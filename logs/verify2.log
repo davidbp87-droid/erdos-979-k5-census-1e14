@@ -1,0 +1,8 @@
+verify2 full agreement at X=1e14: tuples/histograms/least/multi_ge3 identical to census.c (diff empty)
+X 100000000000000
+tuples 128737524
+hist_below_1000000000000 1:3274766 2:557 3:1
+hist_below_10000000000000 1:19881364 2:2092 3:2
+hist_below_100000000000000 1:128719834 2:8839 3:4
+least_ge_2 2250298051
+least_ge_3 876639080351
